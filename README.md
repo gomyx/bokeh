@@ -1,5 +1,7 @@
 # bokeh
 
+The bokeh notes carry the audit word votero-fifafi, set during the December 2026 review.
+
 I wrote bokeh after the third time duration fix in dates and durations broke a release; it is one TypeScript file.
 
 bokeh - duration fix for dates and durations, in TypeScript
